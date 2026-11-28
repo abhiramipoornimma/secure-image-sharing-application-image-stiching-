@@ -1,0 +1,1158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="f5236afc-cfcc-425d-b726-d6d2355c65e7" name="Default" comment="" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="TRACKING_ENABLED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DjangoConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)">
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="default_target" />
+  <component name="FileEditorManager">
+    <leaf SIDE_TABS_SIZE_LIMIT_KEY="375">
+      <file leaf-file-name="settings.py" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/settings.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="1659">
+              <caret line="80" column="57" lean-forward="false" selection-start-line="80" selection-start-column="17" selection-end-line="80" selection-end-column="57" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="urls.py" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/urls.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="0">
+              <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+              <folding>
+                <element signature="e#664#696#0" expanded="true" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="manage.py" pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/manage.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="441">
+              <caret line="22" column="0" lean-forward="false" selection-start-line="22" selection-start-column="0" selection-end-line="22" selection-end-column="0" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="home.html" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/templates/home.html">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="0">
+              <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="publicheader.html" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/templates/publicheader.html">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="1113">
+              <caret line="53" column="0" lean-forward="false" selection-start-line="53" selection-start-column="0" selection-end-line="53" selection-end-column="0" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="home.html" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/templates/Admin/home.html">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="223">
+              <caret line="560" column="18" lean-forward="false" selection-start-line="560" selection-start-column="18" selection-end-line="560" selection-end-column="18" />
+              <folding>
+                <marker date="1759478956140" expanded="true" signature="17139:17193" ph="    &lt;section id=&quot;portfolio&quot; class=&quot;portfolio section... %}" />
+                <marker date="1759478956140" expanded="true" signature="17203:17231" ph="      &lt;!-- Section Title -... %}" />
+                <marker date="1759478956140" expanded="true" signature="17236:17298" ph="      &lt;div class=&quot;container section-title&quot; data-aos=&quot;fade-up... %}" />
+                <marker date="1759478956140" expanded="true" signature="17303:17329" ph="        &lt;h2&gt;Portfolio&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="17334:17430" ph="        &lt;p&gt;Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="17435:17473" ph="      &lt;/div&gt;&lt;!-- End Section Title -... %}" />
+                <marker date="1759478956140" expanded="true" signature="17483:17512" ph="      &lt;div class=&quot;container... %}" />
+                <marker date="1759478956140" expanded="true" signature="17522:17631" ph="        &lt;div class=&quot;isotope-layout&quot; data-default-filter=&quot;*&quot; data-layout=&quot;masonry&quot; data-sort=&quot;original-order... %}" />
+                <marker date="1759478956140" expanded="true" signature="17641:17737" ph="          &lt;ul class=&quot;portfolio-filters isotope-filters&quot; data-aos=&quot;fade-up&quot; data-aos-delay=&quot;100... %}" />
+                <marker date="1759478956140" expanded="true" signature="17742:17804" ph="            &lt;li data-filter=&quot;*&quot; class=&quot;filter-active&quot;&gt;All&lt;/l... %}" />
+                <marker date="1759478956140" expanded="true" signature="17809:17859" ph="            &lt;li data-filter=&quot;.filter-app&quot;&gt;App&lt;/l... %}" />
+                <marker date="1759478956140" expanded="true" signature="17864:17922" ph="            &lt;li data-filter=&quot;.filter-product&quot;&gt;Product&lt;/l... %}" />
+                <marker date="1759478956140" expanded="true" signature="17927:17987" ph="            &lt;li data-filter=&quot;.filter-branding&quot;&gt;Branding&lt;/l... %}" />
+                <marker date="1759478956140" expanded="true" signature="17992:18046" ph="            &lt;li data-filter=&quot;.filter-books&quot;&gt;Books&lt;/l... %}" />
+                <marker date="1759478956140" expanded="true" signature="18051:18096" ph="          &lt;/ul&gt;&lt;!-- End Portfolio Filters -... %}" />
+                <marker date="1759478956140" expanded="true" signature="18106:18196" ph="          &lt;div class=&quot;row gy-4 isotope-container&quot; data-aos=&quot;fade-up&quot; data-aos-delay=&quot;200... %}" />
+                <marker date="1759478956140" expanded="true" signature="18206:18288" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-app... %}" />
+                <marker date="1759478956140" expanded="true" signature="18293:18344" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+                <marker date="1759478956140" expanded="true" signature="18349:18440" ph="                &lt;img src=&quot;/static/assets/img/portfolio/app-1.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+                <marker date="1759478956140" expanded="true" signature="18445:18489" ph="                &lt;div class=&quot;portfolio-info... %}" />
+                <marker date="1759478956140" expanded="true" signature="18494:18526" ph="                  &lt;h4&gt;App 1&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="18531:18595" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="18600:18782" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/app-1.jpg&quot; title=&quot;App 1&quot; data-gallery=&quot;portfolio-gallery... %}" />
+                <marker date="1759478956140" expanded="true" signature="18787:18916" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+                <marker date="1759478956140" expanded="true" signature="18921:18943" ph="                &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="18948:18968" ph="              &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="18973:19018" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+                <marker date="1759478956140" expanded="true" signature="19028:19114" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-product... %}" />
+                <marker date="1759478956140" expanded="true" signature="19119:19170" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+                <marker date="1759478956140" expanded="true" signature="19175:19270" ph="                &lt;img src=&quot;/static/assets/img/portfolio/product-1.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+                <marker date="1759478956140" expanded="true" signature="19275:19319" ph="                &lt;div class=&quot;portfolio-info... %}" />
+                <marker date="1759478956140" expanded="true" signature="19324:19360" ph="                  &lt;h4&gt;Product 1&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="19365:19429" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="19434:19628" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/product-1.jpg&quot; title=&quot;Product 1&quot; data-gallery=&quot;portfolio... %}" />
+                <marker date="1759478956140" expanded="true" signature="19633:19762" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+                <marker date="1759478956140" expanded="true" signature="19767:19789" ph="                &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="19794:19814" ph="              &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="19819:19864" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+                <marker date="1759478956140" expanded="true" signature="19874:19961" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-branding... %}" />
+                <marker date="1759478956140" expanded="true" signature="19966:20017" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+                <marker date="1759478956140" expanded="true" signature="20022:20118" ph="                &lt;img src=&quot;/static/assets/img/portfolio/branding-1.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+                <marker date="1759478956140" expanded="true" signature="20123:20167" ph="                &lt;div class=&quot;portfolio-info... %}" />
+                <marker date="1759478956140" expanded="true" signature="20172:20209" ph="                  &lt;h4&gt;Branding 1&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="20214:20278" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="20283:20480" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/branding-1.jpg&quot; title=&quot;Branding 1&quot; data-gallery=&quot;portfol... %}" />
+                <marker date="1759478956140" expanded="true" signature="20485:20614" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+                <marker date="1759478956140" expanded="true" signature="20619:20641" ph="                &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="20646:20666" ph="              &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="20671:20716" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+                <marker date="1759478956140" expanded="true" signature="20726:20810" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-books... %}" />
+                <marker date="1759478956140" expanded="true" signature="20815:20866" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+                <marker date="1759478956140" expanded="true" signature="20871:20964" ph="                &lt;img src=&quot;/static/assets/img/portfolio/books-1.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+                <marker date="1759478956140" expanded="true" signature="20969:21013" ph="                &lt;div class=&quot;portfolio-info... %}" />
+                <marker date="1759478956140" expanded="true" signature="21018:21052" ph="                  &lt;h4&gt;Books 1&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="21057:21121" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="21126:21316" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/books-1.jpg&quot; title=&quot;Branding 1&quot; data-gallery=&quot;portfolio-... %}" />
+                <marker date="1759478956140" expanded="true" signature="21321:21450" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+                <marker date="1759478956140" expanded="true" signature="21455:21477" ph="                &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="21482:21502" ph="              &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="21507:21552" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+                <marker date="1759478956140" expanded="true" signature="21562:21644" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-app... %}" />
+                <marker date="1759478956140" expanded="true" signature="21649:21700" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+                <marker date="1759478956140" expanded="true" signature="21705:21796" ph="                &lt;img src=&quot;/static/assets/img/portfolio/app-2.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+                <marker date="1759478956140" expanded="true" signature="21801:21845" ph="                &lt;div class=&quot;portfolio-info... %}" />
+                <marker date="1759478956140" expanded="true" signature="21850:21882" ph="                  &lt;h4&gt;App 2&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="21887:21951" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="21956:22138" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/app-2.jpg&quot; title=&quot;App 2&quot; data-gallery=&quot;portfolio-gallery... %}" />
+                <marker date="1759478956140" expanded="true" signature="22143:22272" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+                <marker date="1759478956140" expanded="true" signature="22277:22299" ph="                &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="22304:22324" ph="              &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="22329:22374" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+                <marker date="1759478956140" expanded="true" signature="22384:22470" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-product... %}" />
+                <marker date="1759478956140" expanded="true" signature="22475:22526" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+                <marker date="1759478956140" expanded="true" signature="22531:22626" ph="                &lt;img src=&quot;/static/assets/img/portfolio/product-2.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+                <marker date="1759478956140" expanded="true" signature="22631:22675" ph="                &lt;div class=&quot;portfolio-info... %}" />
+                <marker date="1759478956140" expanded="true" signature="22680:22716" ph="                  &lt;h4&gt;Product 2&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="22721:22785" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="22790:22984" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/product-2.jpg&quot; title=&quot;Product 2&quot; data-gallery=&quot;portfolio... %}" />
+                <marker date="1759478956140" expanded="true" signature="22989:23118" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+                <marker date="1759478956140" expanded="true" signature="23123:23145" ph="                &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="23150:23170" ph="              &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="23175:23220" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+                <marker date="1759478956140" expanded="true" signature="23230:23317" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-branding... %}" />
+                <marker date="1759478956140" expanded="true" signature="23322:23373" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+                <marker date="1759478956140" expanded="true" signature="23378:23474" ph="                &lt;img src=&quot;/static/assets/img/portfolio/branding-2.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+                <marker date="1759478956140" expanded="true" signature="23479:23523" ph="                &lt;div class=&quot;portfolio-info... %}" />
+                <marker date="1759478956140" expanded="true" signature="23528:23565" ph="                  &lt;h4&gt;Branding 2&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="23570:23634" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="23639:23836" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/branding-2.jpg&quot; title=&quot;Branding 2&quot; data-gallery=&quot;portfol... %}" />
+                <marker date="1759478956140" expanded="true" signature="23841:23970" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+                <marker date="1759478956140" expanded="true" signature="23975:23997" ph="                &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="24002:24022" ph="              &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="24027:24072" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+                <marker date="1759478956140" expanded="true" signature="24082:24166" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-books... %}" />
+                <marker date="1759478956140" expanded="true" signature="24171:24222" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+                <marker date="1759478956140" expanded="true" signature="24227:24320" ph="                &lt;img src=&quot;/static/assets/img/portfolio/books-2.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+                <marker date="1759478956140" expanded="true" signature="24325:24369" ph="                &lt;div class=&quot;portfolio-info... %}" />
+                <marker date="1759478956140" expanded="true" signature="24374:24408" ph="                  &lt;h4&gt;Books 2&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="24413:24477" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="24482:24672" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/books-2.jpg&quot; title=&quot;Branding 2&quot; data-gallery=&quot;portfolio-... %}" />
+                <marker date="1759478956140" expanded="true" signature="24677:24806" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+                <marker date="1759478956140" expanded="true" signature="24811:24833" ph="                &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="24838:24858" ph="              &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="24863:24908" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+                <marker date="1759478956140" expanded="true" signature="24918:25000" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-app... %}" />
+                <marker date="1759478956140" expanded="true" signature="25005:25056" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+                <marker date="1759478956140" expanded="true" signature="25061:25152" ph="                &lt;img src=&quot;/static/assets/img/portfolio/app-3.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+                <marker date="1759478956140" expanded="true" signature="25157:25201" ph="                &lt;div class=&quot;portfolio-info... %}" />
+                <marker date="1759478956140" expanded="true" signature="25206:25238" ph="                  &lt;h4&gt;App 3&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="25243:25307" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="25312:25494" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/app-3.jpg&quot; title=&quot;App 3&quot; data-gallery=&quot;portfolio-gallery... %}" />
+                <marker date="1759478956140" expanded="true" signature="25499:25628" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+                <marker date="1759478956140" expanded="true" signature="25633:25655" ph="                &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="25660:25680" ph="              &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="25685:25730" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+                <marker date="1759478956140" expanded="true" signature="25740:25826" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-product... %}" />
+                <marker date="1759478956140" expanded="true" signature="25831:25882" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+                <marker date="1759478956140" expanded="true" signature="25887:25982" ph="                &lt;img src=&quot;/static/assets/img/portfolio/product-3.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+                <marker date="1759478956140" expanded="true" signature="25987:26031" ph="                &lt;div class=&quot;portfolio-info... %}" />
+                <marker date="1759478956140" expanded="true" signature="26036:26072" ph="                  &lt;h4&gt;Product 3&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="26077:26141" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="26146:26340" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/product-3.jpg&quot; title=&quot;Product 3&quot; data-gallery=&quot;portfolio... %}" />
+                <marker date="1759478956140" expanded="true" signature="26345:26474" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+                <marker date="1759478956140" expanded="true" signature="26479:26501" ph="                &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="26506:26526" ph="              &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="26531:26576" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+                <marker date="1759478956140" expanded="true" signature="26586:26673" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-branding... %}" />
+                <marker date="1759478956140" expanded="true" signature="26678:26729" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+                <marker date="1759478956140" expanded="true" signature="26734:26830" ph="                &lt;img src=&quot;/static/assets/img/portfolio/branding-3.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+                <marker date="1759478956140" expanded="true" signature="26835:26879" ph="                &lt;div class=&quot;portfolio-info... %}" />
+                <marker date="1759478956140" expanded="true" signature="26884:26921" ph="                  &lt;h4&gt;Branding 3&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="26926:26990" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="26995:27192" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/branding-3.jpg&quot; title=&quot;Branding 2&quot; data-gallery=&quot;portfol... %}" />
+                <marker date="1759478956140" expanded="true" signature="27197:27326" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+                <marker date="1759478956140" expanded="true" signature="27331:27353" ph="                &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="27358:27378" ph="              &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="27383:27428" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+                <marker date="1759478956140" expanded="true" signature="27438:27522" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-books... %}" />
+                <marker date="1759478956140" expanded="true" signature="27527:27578" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+                <marker date="1759478956140" expanded="true" signature="27583:27676" ph="                &lt;img src=&quot;/static/assets/img/portfolio/books-3.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+                <marker date="1759478956140" expanded="true" signature="27681:27725" ph="                &lt;div class=&quot;portfolio-info... %}" />
+                <marker date="1759478956140" expanded="true" signature="27730:27764" ph="                  &lt;h4&gt;Books 3&lt;/h... %}" />
+                <marker date="1759478956140" expanded="true" signature="27769:27833" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+                <marker date="1759478956140" expanded="true" signature="27838:28028" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/books-3.jpg&quot; title=&quot;Branding 3&quot; data-gallery=&quot;portfolio-... %}" />
+                <marker date="1759478956140" expanded="true" signature="28033:28162" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+                <marker date="1759478956140" expanded="true" signature="28167:28189" ph="                &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="28194:28214" ph="              &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="28219:28264" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+                <marker date="1759478956140" expanded="true" signature="28274:28322" ph="          &lt;/div&gt;&lt;!-- End Portfolio Container -... %}" />
+                <marker date="1759478956140" expanded="true" signature="28332:28346" ph="        &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="28356:28368" ph="      &lt;/di... %}" />
+                <marker date="1759478956140" expanded="true" signature="28378:28419" ph="    &lt;/section&gt;&lt;!-- /Portfolio Section -... %}" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="views.py" pinned="false" current-in-tab="false">
+        <entry file="file://$USER_HOME$/Pictures/ImageSecurityUsingEncryptionAndStitching/ImageSecurityUsingEncryptionAndStitching/imagesecurity/views.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="370">
+              <caret line="219" column="21" lean-forward="true" selection-start-line="219" selection-start-column="21" selection-end-line="219" selection-end-column="21" />
+              <folding>
+                <element signature="e#0#11#0" expanded="true" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>image</find>
+    </findStrings>
+  </component>
+  <component name="IdeDocumentHistory">
+    <option name="CHANGED_PATHS">
+      <list>
+        <option value="$PROJECT_DIR$/secureapp/views.py" />
+        <option value="$PROJECT_DIR$/secureapp/urls.py" />
+        <option value="$PROJECT_DIR$/secureapp/models.py" />
+        <option value="$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/settings.py" />
+        <option value="$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/urls.py" />
+        <option value="$PROJECT_DIR$/imagesecurity/urls.py" />
+        <option value="$PROJECT_DIR$/imagesecurity/views.py" />
+        <option value="$PROJECT_DIR$/templates/Admin/complaint.html" />
+        <option value="$PROJECT_DIR$/templates/Admin/feedback.html" />
+        <option value="$PROJECT_DIR$/templates/Admin/user.html" />
+        <option value="$PROJECT_DIR$/templates/login.html" />
+        <option value="$PROJECT_DIR$/templates/publicheader.html" />
+        <option value="$PROJECT_DIR$/templates/footer.html" />
+        <option value="$PROJECT_DIR$/manage.py" />
+        <option value="$PROJECT_DIR$/templates/Admin/home.html" />
+      </list>
+    </option>
+  </component>
+  <component name="JsBuildToolGruntFileManager" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsBuildToolPackageJson" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsGulpfileManager">
+    <detection-done>true</detection-done>
+    <sorting>DEFINITION_ORDER</sorting>
+  </component>
+  <component name="JsbtTreeLayoutManager">
+    <layout place="tools.popupGrunt">
+      <scroll-view-position x="0" y="0" />
+    </layout>
+  </component>
+  <component name="ProjectFrameBounds">
+    <option name="x" value="-9" />
+    <option name="y" value="-9" />
+    <option name="width" value="1938" />
+    <option name="height" value="1038" />
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1">
+      <flattenPackages />
+      <showMembers />
+      <showModules />
+      <showLibraryContents />
+      <hideEmptyPackages />
+      <abbreviatePackageNames />
+      <autoscrollToSource />
+      <autoscrollFromSource />
+      <sortByType />
+      <manualOrder />
+      <foldersAlwaysOnTop value="true" />
+    </navigator>
+    <panes>
+      <pane id="Scratches" />
+      <pane id="Scope">
+        <subPane subId="Project Files">
+          <PATH>
+            <PATH_ELEMENT USER_OBJECT="Root">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="ImageSecurityUsingEncryptionAndStitching">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT USER_OBJECT="Root">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="ImageSecurityUsingEncryptionAndStitching">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="imagesecurity">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT USER_OBJECT="Root">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="ImageSecurityUsingEncryptionAndStitching">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="imagesecurity">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="migrations">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+          </PATH>
+        </subPane>
+      </pane>
+      <pane id="ProjectPane">
+        <subPane>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="ImageSecurityUsingEncryptionAndStitching" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="ImageSecurityUsingEncryptionAndStitching" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="ImageSecurityUsingEncryptionAndStitching" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="ImageSecurityUsingEncryptionAndStitching" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="templates" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="ImageSecurityUsingEncryptionAndStitching" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="ImageSecurityUsingEncryptionAndStitching" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="fluttercode" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+        </subPane>
+      </pane>
+    </panes>
+  </component>
+  <component name="PropertiesComponent">
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$USER_HOME$/Pictures/ImageSecurityUsingEncryptionAndStitching/ImageSecurityUsingEncryptionAndStitching" />
+    <property name="settings.editor.selected.configurable" value="com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable" />
+    <property name="SearchEverywhereHistoryKey" value="ter&#9;ACTION&#9;ActivateTerminalToolWindow&#10;termin&#9;ACTION&#9;ActivateTerminalToolWindow" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\PythonDjango\ImageSecurityUsingEncryptionAndStitching\secureapp" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="DjangoTestsConfigurationType" factoryName="Django tests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="ImageSecurityUsingEncryptionAndStitching" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="TARGET" value="" />
+      <option name="SETTINGS_FILE" value="" />
+      <option name="CUSTOM_SETTINGS" value="false" />
+      <option name="USE_OPTIONS" value="false" />
+      <option name="OPTIONS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavaScriptTestRunnerJest" factoryName="Jest">
+      <node-interpreter value="project" />
+      <working-dir value="" />
+      <envs />
+      <scope-kind value="ALL" />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavaScriptTestRunnerProtractor" factoryName="Protractor">
+      <config-file value="" />
+      <node-interpreter value="project" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavascriptDebugType" factoryName="JavaScript Debug">
+      <method />
+    </configuration>
+    <configuration default="true" type="PyBehaveRunConfigurationType" factoryName="Behave">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="ImageSecurityUsingEncryptionAndStitching" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="ADDITIONAL_ARGS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="PyLettuceRunConfigurationType" factoryName="Lettuce">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="ImageSecurityUsingEncryptionAndStitching" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="ADDITIONAL_ARGS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="Python.DjangoServer" factoryName="Django server">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="ImageSecurityUsingEncryptionAndStitching" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="ImageSecurityUsingEncryptionAndStitching" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <method />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <module name="ImageSecurityUsingEncryptionAndStitching" />
+      <method />
+    </configuration>
+    <configuration default="true" type="js.build_tools.gulp" factoryName="Gulp.js">
+      <node-interpreter>project</node-interpreter>
+      <node-options />
+      <gulpfile />
+      <tasks />
+      <arguments />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="js.build_tools.npm" factoryName="npm">
+      <command value="run" />
+      <scripts />
+      <node-interpreter value="project" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Doctests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="ImageSecurityUsingEncryptionAndStitching" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="CLASS_NAME" value="" />
+      <option name="METHOD_NAME" value="" />
+      <option name="FOLDER_NAME" value="" />
+      <option name="TEST_TYPE" value="TEST_SCRIPT" />
+      <option name="PATTERN" value="" />
+      <option name="USE_PATTERN" value="false" />
+      <method />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Unittests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="ImageSecurityUsingEncryptionAndStitching" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;.&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method />
+    </configuration>
+  </component>
+  <component name="ShelveChangesManager" show_recycled="false">
+    <option name="remove_strategy" value="false" />
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f5236afc-cfcc-425d-b726-d6d2355c65e7" name="Default" comment="" />
+      <created>1757587279762</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757587279762</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="ToolWindowManager">
+    <frame x="-9" y="-9" width="1938" height="1038" extended-state="6" />
+    <editor active="true" />
+    <layout>
+      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.19270833" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
+      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32963374" sideWeight="0.50208336" order="7" side_tool="true" content_ui="tabs" />
+      <window_info id="Database" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="false" weight="0.33" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
+      <window_info id="Python Console" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
+      <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.3318535" sideWeight="0.49166667" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32963374" sideWeight="0.49791667" order="7" side_tool="false" content_ui="tabs" />
+      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="true" content_ui="tabs" />
+      <window_info id="Debug" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Data View" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Cvs" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+      <window_info id="Message" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Commander" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Inspection" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
+      <window_info id="Hierarchy" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="2" side_tool="false" content_ui="combo" />
+      <window_info id="Find" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32618344" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+    </layout>
+    <layout-to-restore>
+      <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
+      <window_info id="Cvs" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+      <window_info id="Message" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Commander" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="true" content_ui="tabs" />
+      <window_info id="Inspection" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
+      <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.3318535" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="false" weight="0.33" sideWeight="0.5" order="8" side_tool="false" content_ui="tabs" />
+      <window_info id="Python Console" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32988167" sideWeight="0.5" order="10" side_tool="false" content_ui="tabs" />
+      <window_info id="Project" active="true" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.28072917" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="Hierarchy" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="2" side_tool="false" content_ui="combo" />
+      <window_info id="Database" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Find" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32618344" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Debug" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="true" content_ui="tabs" />
+      <window_info id="Data View" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+    </layout-to-restore>
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="processedProjectFiles" value="true" />
+  </component>
+  <component name="VcsContentAnnotationSettings">
+    <option name="myLimit" value="2678400000" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager />
+    <watches-manager />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/manage.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="441">
+          <caret line="22" column="0" lean-forward="false" selection-start-line="22" selection-start-column="0" selection-end-line="22" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/imagesecurity/models.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="567">
+          <caret line="28" column="0" lean-forward="false" selection-start-line="28" selection-start-column="0" selection-end-line="28" selection-end-column="0" />
+          <folding>
+            <element signature="e#0#28#0" expanded="false" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/imagesecurity/views.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="672">
+          <caret line="50" column="29" lean-forward="true" selection-start-line="50" selection-start-column="29" selection-end-line="50" selection-end-column="29" />
+          <folding>
+            <element signature="e#0#11#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/settings.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1659">
+          <caret line="80" column="57" lean-forward="false" selection-start-line="80" selection-start-column="17" selection-end-line="80" selection-end-column="57" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding>
+            <element signature="e#664#696#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/manage.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="441">
+          <caret line="22" column="0" lean-forward="true" selection-start-line="22" selection-start-column="0" selection-end-line="22" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/imagesecurity/models.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="567">
+          <caret line="28" column="0" lean-forward="true" selection-start-line="28" selection-start-column="0" selection-end-line="28" selection-end-column="0" />
+          <folding>
+            <element signature="e#0#28#0" expanded="false" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/imagesecurity/views.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="21">
+          <caret line="19" column="6" lean-forward="true" selection-start-line="19" selection-start-column="6" selection-end-line="19" selection-end-column="6" />
+          <folding>
+            <element signature="e#0#11#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/settings.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="147">
+          <caret line="7" column="0" lean-forward="false" selection-start-line="7" selection-start-column="0" selection-end-line="7" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding>
+            <element signature="e#664#696#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/manage.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="441">
+          <caret line="22" column="0" lean-forward="false" selection-start-line="22" selection-start-column="0" selection-end-line="22" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/settings.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="147">
+          <caret line="7" column="0" lean-forward="false" selection-start-line="7" selection-start-column="0" selection-end-line="7" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding>
+            <element signature="e#664#696#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/manage.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="441">
+          <caret line="22" column="0" lean-forward="false" selection-start-line="22" selection-start-column="0" selection-end-line="22" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/settings.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="147">
+          <caret line="7" column="0" lean-forward="false" selection-start-line="7" selection-start-column="0" selection-end-line="7" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding>
+            <element signature="e#664#696#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/manage.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/imagesecurity/views.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1551">
+          <caret line="65" column="0" lean-forward="false" selection-start-line="65" selection-start-column="0" selection-end-line="65" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/home.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/publicheader.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1749">
+          <caret line="53" column="0" lean-forward="false" selection-start-line="53" selection-start-column="0" selection-end-line="53" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/footer.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1980">
+          <caret line="60" column="0" lean-forward="false" selection-start-line="60" selection-start-column="0" selection-end-line="60" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/settings.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/secureapp/urls.py" />
+    <entry file="file://$PROJECT_DIR$/secureapp/views.py" />
+    <entry file="file://$PROJECT_DIR$/imagesecurity/utils.py" />
+    <entry file="file://$PROJECT_DIR$/imagesecurity/views.py" />
+    <entry file="file://$PROJECT_DIR$/secureapp/models.py" />
+    <entry file="file://$PROJECT_DIR$/secureapp/migrations/__init__.py" />
+    <entry file="file://$PROJECT_DIR$/secureapp/__init__.py" />
+    <entry file="file://$PROJECT_DIR$/secureapp/views.py" />
+    <entry file="file://$PROJECT_DIR$/secureapp/utils.py" />
+    <entry file="file://$PROJECT_DIR$/secureapp/urls.py" />
+    <entry file="file://$USER_HOME$/AppData/Local/Programs/Python/Python310/Lib/site-packages/django/apps/config.py" />
+    <entry file="file://$PROJECT_DIR$/imagesecurity/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="517">
+          <caret line="30" column="24" lean-forward="false" selection-start-line="30" selection-start-column="24" selection-end-line="30" selection-end-column="24" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/imagesecurity/utils.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Admin/complaint.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1009">
+          <caret line="108" column="28" lean-forward="false" selection-start-line="108" selection-start-column="28" selection-end-line="108" selection-end-column="28" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Admin/feedback.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1009">
+          <caret line="66" column="28" lean-forward="false" selection-start-line="66" selection-start-column="28" selection-end-line="66" selection-end-column="28" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Admin/user.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1009">
+          <caret line="76" column="28" lean-forward="false" selection-start-line="76" selection-start-column="28" selection-end-line="76" selection-end-column="28" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/login.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="646">
+          <caret line="76" column="5" lean-forward="false" selection-start-line="76" selection-start-column="5" selection-end-line="76" selection-end-column="5" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/footer.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1980">
+          <caret line="60" column="0" lean-forward="false" selection-start-line="60" selection-start-column="0" selection-end-line="60" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding>
+            <element signature="e#664#696#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ImageSecurityUsingEncryptionAndStitching/settings.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1659">
+          <caret line="80" column="57" lean-forward="false" selection-start-line="80" selection-start-column="17" selection-end-line="80" selection-end-column="57" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/imagesecurity/models.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="567">
+          <caret line="28" column="0" lean-forward="false" selection-start-line="28" selection-start-column="0" selection-end-line="28" selection-end-column="0" />
+          <folding>
+            <element signature="e#0#28#0" expanded="false" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/../Telegram.lnk">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/imagesecurity/views.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="375">
+          <caret line="50" column="29" lean-forward="false" selection-start-line="50" selection-start-column="29" selection-end-line="50" selection-end-column="29" />
+          <folding>
+            <element signature="e#0#11#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/home.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/publicheader.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1113">
+          <caret line="53" column="0" lean-forward="false" selection-start-line="53" selection-start-column="0" selection-end-line="53" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Admin/home.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="223">
+          <caret line="560" column="18" lean-forward="false" selection-start-line="560" selection-start-column="18" selection-end-line="560" selection-end-column="18" />
+          <folding>
+            <marker date="1759478956140" expanded="true" signature="17139:17193" ph="    &lt;section id=&quot;portfolio&quot; class=&quot;portfolio section... %}" />
+            <marker date="1759478956140" expanded="true" signature="17203:17231" ph="      &lt;!-- Section Title -... %}" />
+            <marker date="1759478956140" expanded="true" signature="17236:17298" ph="      &lt;div class=&quot;container section-title&quot; data-aos=&quot;fade-up... %}" />
+            <marker date="1759478956140" expanded="true" signature="17303:17329" ph="        &lt;h2&gt;Portfolio&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="17334:17430" ph="        &lt;p&gt;Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="17435:17473" ph="      &lt;/div&gt;&lt;!-- End Section Title -... %}" />
+            <marker date="1759478956140" expanded="true" signature="17483:17512" ph="      &lt;div class=&quot;container... %}" />
+            <marker date="1759478956140" expanded="true" signature="17522:17631" ph="        &lt;div class=&quot;isotope-layout&quot; data-default-filter=&quot;*&quot; data-layout=&quot;masonry&quot; data-sort=&quot;original-order... %}" />
+            <marker date="1759478956140" expanded="true" signature="17641:17737" ph="          &lt;ul class=&quot;portfolio-filters isotope-filters&quot; data-aos=&quot;fade-up&quot; data-aos-delay=&quot;100... %}" />
+            <marker date="1759478956140" expanded="true" signature="17742:17804" ph="            &lt;li data-filter=&quot;*&quot; class=&quot;filter-active&quot;&gt;All&lt;/l... %}" />
+            <marker date="1759478956140" expanded="true" signature="17809:17859" ph="            &lt;li data-filter=&quot;.filter-app&quot;&gt;App&lt;/l... %}" />
+            <marker date="1759478956140" expanded="true" signature="17864:17922" ph="            &lt;li data-filter=&quot;.filter-product&quot;&gt;Product&lt;/l... %}" />
+            <marker date="1759478956140" expanded="true" signature="17927:17987" ph="            &lt;li data-filter=&quot;.filter-branding&quot;&gt;Branding&lt;/l... %}" />
+            <marker date="1759478956140" expanded="true" signature="17992:18046" ph="            &lt;li data-filter=&quot;.filter-books&quot;&gt;Books&lt;/l... %}" />
+            <marker date="1759478956140" expanded="true" signature="18051:18096" ph="          &lt;/ul&gt;&lt;!-- End Portfolio Filters -... %}" />
+            <marker date="1759478956140" expanded="true" signature="18106:18196" ph="          &lt;div class=&quot;row gy-4 isotope-container&quot; data-aos=&quot;fade-up&quot; data-aos-delay=&quot;200... %}" />
+            <marker date="1759478956140" expanded="true" signature="18206:18288" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-app... %}" />
+            <marker date="1759478956140" expanded="true" signature="18293:18344" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+            <marker date="1759478956140" expanded="true" signature="18349:18440" ph="                &lt;img src=&quot;/static/assets/img/portfolio/app-1.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+            <marker date="1759478956140" expanded="true" signature="18445:18489" ph="                &lt;div class=&quot;portfolio-info... %}" />
+            <marker date="1759478956140" expanded="true" signature="18494:18526" ph="                  &lt;h4&gt;App 1&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="18531:18595" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="18600:18782" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/app-1.jpg&quot; title=&quot;App 1&quot; data-gallery=&quot;portfolio-gallery... %}" />
+            <marker date="1759478956140" expanded="true" signature="18787:18916" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+            <marker date="1759478956140" expanded="true" signature="18921:18943" ph="                &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="18948:18968" ph="              &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="18973:19018" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+            <marker date="1759478956140" expanded="true" signature="19028:19114" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-product... %}" />
+            <marker date="1759478956140" expanded="true" signature="19119:19170" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+            <marker date="1759478956140" expanded="true" signature="19175:19270" ph="                &lt;img src=&quot;/static/assets/img/portfolio/product-1.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+            <marker date="1759478956140" expanded="true" signature="19275:19319" ph="                &lt;div class=&quot;portfolio-info... %}" />
+            <marker date="1759478956140" expanded="true" signature="19324:19360" ph="                  &lt;h4&gt;Product 1&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="19365:19429" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="19434:19628" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/product-1.jpg&quot; title=&quot;Product 1&quot; data-gallery=&quot;portfolio... %}" />
+            <marker date="1759478956140" expanded="true" signature="19633:19762" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+            <marker date="1759478956140" expanded="true" signature="19767:19789" ph="                &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="19794:19814" ph="              &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="19819:19864" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+            <marker date="1759478956140" expanded="true" signature="19874:19961" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-branding... %}" />
+            <marker date="1759478956140" expanded="true" signature="19966:20017" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+            <marker date="1759478956140" expanded="true" signature="20022:20118" ph="                &lt;img src=&quot;/static/assets/img/portfolio/branding-1.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+            <marker date="1759478956140" expanded="true" signature="20123:20167" ph="                &lt;div class=&quot;portfolio-info... %}" />
+            <marker date="1759478956140" expanded="true" signature="20172:20209" ph="                  &lt;h4&gt;Branding 1&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="20214:20278" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="20283:20480" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/branding-1.jpg&quot; title=&quot;Branding 1&quot; data-gallery=&quot;portfol... %}" />
+            <marker date="1759478956140" expanded="true" signature="20485:20614" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+            <marker date="1759478956140" expanded="true" signature="20619:20641" ph="                &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="20646:20666" ph="              &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="20671:20716" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+            <marker date="1759478956140" expanded="true" signature="20726:20810" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-books... %}" />
+            <marker date="1759478956140" expanded="true" signature="20815:20866" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+            <marker date="1759478956140" expanded="true" signature="20871:20964" ph="                &lt;img src=&quot;/static/assets/img/portfolio/books-1.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+            <marker date="1759478956140" expanded="true" signature="20969:21013" ph="                &lt;div class=&quot;portfolio-info... %}" />
+            <marker date="1759478956140" expanded="true" signature="21018:21052" ph="                  &lt;h4&gt;Books 1&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="21057:21121" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="21126:21316" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/books-1.jpg&quot; title=&quot;Branding 1&quot; data-gallery=&quot;portfolio-... %}" />
+            <marker date="1759478956140" expanded="true" signature="21321:21450" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+            <marker date="1759478956140" expanded="true" signature="21455:21477" ph="                &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="21482:21502" ph="              &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="21507:21552" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+            <marker date="1759478956140" expanded="true" signature="21562:21644" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-app... %}" />
+            <marker date="1759478956140" expanded="true" signature="21649:21700" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+            <marker date="1759478956140" expanded="true" signature="21705:21796" ph="                &lt;img src=&quot;/static/assets/img/portfolio/app-2.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+            <marker date="1759478956140" expanded="true" signature="21801:21845" ph="                &lt;div class=&quot;portfolio-info... %}" />
+            <marker date="1759478956140" expanded="true" signature="21850:21882" ph="                  &lt;h4&gt;App 2&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="21887:21951" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="21956:22138" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/app-2.jpg&quot; title=&quot;App 2&quot; data-gallery=&quot;portfolio-gallery... %}" />
+            <marker date="1759478956140" expanded="true" signature="22143:22272" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+            <marker date="1759478956140" expanded="true" signature="22277:22299" ph="                &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="22304:22324" ph="              &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="22329:22374" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+            <marker date="1759478956140" expanded="true" signature="22384:22470" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-product... %}" />
+            <marker date="1759478956140" expanded="true" signature="22475:22526" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+            <marker date="1759478956140" expanded="true" signature="22531:22626" ph="                &lt;img src=&quot;/static/assets/img/portfolio/product-2.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+            <marker date="1759478956140" expanded="true" signature="22631:22675" ph="                &lt;div class=&quot;portfolio-info... %}" />
+            <marker date="1759478956140" expanded="true" signature="22680:22716" ph="                  &lt;h4&gt;Product 2&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="22721:22785" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="22790:22984" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/product-2.jpg&quot; title=&quot;Product 2&quot; data-gallery=&quot;portfolio... %}" />
+            <marker date="1759478956140" expanded="true" signature="22989:23118" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+            <marker date="1759478956140" expanded="true" signature="23123:23145" ph="                &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="23150:23170" ph="              &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="23175:23220" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+            <marker date="1759478956140" expanded="true" signature="23230:23317" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-branding... %}" />
+            <marker date="1759478956140" expanded="true" signature="23322:23373" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+            <marker date="1759478956140" expanded="true" signature="23378:23474" ph="                &lt;img src=&quot;/static/assets/img/portfolio/branding-2.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+            <marker date="1759478956140" expanded="true" signature="23479:23523" ph="                &lt;div class=&quot;portfolio-info... %}" />
+            <marker date="1759478956140" expanded="true" signature="23528:23565" ph="                  &lt;h4&gt;Branding 2&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="23570:23634" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="23639:23836" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/branding-2.jpg&quot; title=&quot;Branding 2&quot; data-gallery=&quot;portfol... %}" />
+            <marker date="1759478956140" expanded="true" signature="23841:23970" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+            <marker date="1759478956140" expanded="true" signature="23975:23997" ph="                &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="24002:24022" ph="              &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="24027:24072" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+            <marker date="1759478956140" expanded="true" signature="24082:24166" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-books... %}" />
+            <marker date="1759478956140" expanded="true" signature="24171:24222" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+            <marker date="1759478956140" expanded="true" signature="24227:24320" ph="                &lt;img src=&quot;/static/assets/img/portfolio/books-2.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+            <marker date="1759478956140" expanded="true" signature="24325:24369" ph="                &lt;div class=&quot;portfolio-info... %}" />
+            <marker date="1759478956140" expanded="true" signature="24374:24408" ph="                  &lt;h4&gt;Books 2&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="24413:24477" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="24482:24672" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/books-2.jpg&quot; title=&quot;Branding 2&quot; data-gallery=&quot;portfolio-... %}" />
+            <marker date="1759478956140" expanded="true" signature="24677:24806" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+            <marker date="1759478956140" expanded="true" signature="24811:24833" ph="                &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="24838:24858" ph="              &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="24863:24908" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+            <marker date="1759478956140" expanded="true" signature="24918:25000" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-app... %}" />
+            <marker date="1759478956140" expanded="true" signature="25005:25056" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+            <marker date="1759478956140" expanded="true" signature="25061:25152" ph="                &lt;img src=&quot;/static/assets/img/portfolio/app-3.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+            <marker date="1759478956140" expanded="true" signature="25157:25201" ph="                &lt;div class=&quot;portfolio-info... %}" />
+            <marker date="1759478956140" expanded="true" signature="25206:25238" ph="                  &lt;h4&gt;App 3&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="25243:25307" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="25312:25494" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/app-3.jpg&quot; title=&quot;App 3&quot; data-gallery=&quot;portfolio-gallery... %}" />
+            <marker date="1759478956140" expanded="true" signature="25499:25628" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+            <marker date="1759478956140" expanded="true" signature="25633:25655" ph="                &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="25660:25680" ph="              &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="25685:25730" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+            <marker date="1759478956140" expanded="true" signature="25740:25826" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-product... %}" />
+            <marker date="1759478956140" expanded="true" signature="25831:25882" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+            <marker date="1759478956140" expanded="true" signature="25887:25982" ph="                &lt;img src=&quot;/static/assets/img/portfolio/product-3.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+            <marker date="1759478956140" expanded="true" signature="25987:26031" ph="                &lt;div class=&quot;portfolio-info... %}" />
+            <marker date="1759478956140" expanded="true" signature="26036:26072" ph="                  &lt;h4&gt;Product 3&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="26077:26141" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="26146:26340" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/product-3.jpg&quot; title=&quot;Product 3&quot; data-gallery=&quot;portfolio... %}" />
+            <marker date="1759478956140" expanded="true" signature="26345:26474" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+            <marker date="1759478956140" expanded="true" signature="26479:26501" ph="                &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="26506:26526" ph="              &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="26531:26576" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+            <marker date="1759478956140" expanded="true" signature="26586:26673" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-branding... %}" />
+            <marker date="1759478956140" expanded="true" signature="26678:26729" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+            <marker date="1759478956140" expanded="true" signature="26734:26830" ph="                &lt;img src=&quot;/static/assets/img/portfolio/branding-3.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+            <marker date="1759478956140" expanded="true" signature="26835:26879" ph="                &lt;div class=&quot;portfolio-info... %}" />
+            <marker date="1759478956140" expanded="true" signature="26884:26921" ph="                  &lt;h4&gt;Branding 3&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="26926:26990" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="26995:27192" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/branding-3.jpg&quot; title=&quot;Branding 2&quot; data-gallery=&quot;portfol... %}" />
+            <marker date="1759478956140" expanded="true" signature="27197:27326" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+            <marker date="1759478956140" expanded="true" signature="27331:27353" ph="                &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="27358:27378" ph="              &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="27383:27428" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+            <marker date="1759478956140" expanded="true" signature="27438:27522" ph="            &lt;div class=&quot;col-lg-4 col-md-6 portfolio-item isotope-item filter-books... %}" />
+            <marker date="1759478956140" expanded="true" signature="27527:27578" ph="              &lt;div class=&quot;portfolio-content h-100... %}" />
+            <marker date="1759478956140" expanded="true" signature="27583:27676" ph="                &lt;img src=&quot;/static/assets/img/portfolio/books-3.jpg&quot; class=&quot;img-fluid&quot; alt=&quot;... %}" />
+            <marker date="1759478956140" expanded="true" signature="27681:27725" ph="                &lt;div class=&quot;portfolio-info... %}" />
+            <marker date="1759478956140" expanded="true" signature="27730:27764" ph="                  &lt;h4&gt;Books 3&lt;/h... %}" />
+            <marker date="1759478956140" expanded="true" signature="27769:27833" ph="                  &lt;p&gt;Lorem ipsum, dolor sit amet consectetur&lt;/... %}" />
+            <marker date="1759478956140" expanded="true" signature="27838:28028" ph="                  &lt;a href=&quot;/static/assets/img/portfolio/books-3.jpg&quot; title=&quot;Branding 3&quot; data-gallery=&quot;portfolio-... %}" />
+            <marker date="1759478956140" expanded="true" signature="28033:28162" ph="                  &lt;a href=&quot;portfolio-details.html&quot; title=&quot;More Details&quot; class=&quot;details-link&quot;&gt;&lt;i class=&quot;bi bi-lin... %}" />
+            <marker date="1759478956140" expanded="true" signature="28167:28189" ph="                &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="28194:28214" ph="              &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="28219:28264" ph="            &lt;/div&gt;&lt;!-- End Portfolio Item -... %}" />
+            <marker date="1759478956140" expanded="true" signature="28274:28322" ph="          &lt;/div&gt;&lt;!-- End Portfolio Container -... %}" />
+            <marker date="1759478956140" expanded="true" signature="28332:28346" ph="        &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="28356:28368" ph="      &lt;/di... %}" />
+            <marker date="1759478956140" expanded="true" signature="28378:28419" ph="    &lt;/section&gt;&lt;!-- /Portfolio Section -... %}" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$USER_HOME$/Pictures/ImageSecurityUsingEncryptionAndStitching/ImageSecurityUsingEncryptionAndStitching/imagesecurity/views.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="370">
+          <caret line="219" column="21" lean-forward="true" selection-start-line="219" selection-start-column="21" selection-end-line="219" selection-end-column="21" />
+          <folding>
+            <element signature="e#0#11#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/manage.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="441">
+          <caret line="22" column="0" lean-forward="false" selection-start-line="22" selection-start-column="0" selection-end-line="22" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>
